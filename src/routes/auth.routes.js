@@ -10,11 +10,6 @@ import {
   resetPassword,
 } from "../controllers/auth.controller.js";
 import { protect } from "../middleware/auth.js";
-import { createRequire } from 'module';
-
-var require = createRequire(import.meta.url);
-var module = { exports: {} };
-
 const router = express.Router();
 
 router.post("/register", register);
